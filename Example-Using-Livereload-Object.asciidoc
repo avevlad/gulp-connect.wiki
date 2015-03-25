@@ -6,18 +6,16 @@ Example Use:
 ----
 var gulp = require('gulp'),
   livereload = require('gulp-livereload'),
-  connect = require('gulp-connect');
-
-var DEST = "your-path-to-app";
-var config = {
+  connect = require('gulp-connect'),
+  DEST = "your-path-to-app",
+  config = {
     root: [DEST],
     livereload: {enable: true, port: 1234},
     host: 'localhost',
     port: 5000
   };
+
 gulp.task('webserver', function(){
   connect.server(config);
 });
-
-
 ----
